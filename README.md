@@ -1,88 +1,39 @@
-# Hi, I'm Issaka Mohammed
+![Business Central portfolio: six end-to-end projects](assets/portfolio.png)
 
-Business Central Developer (AL) | MB-800 & MB-820 Certified | BSc Computer Science, MSc Information Systems
+# Issaka Mohammed
 
-I build on Dynamics 365 Business Central: AL extensions, reporting on Business Central data, and data migration into it. Each of the five projects below was built end-to-end, with architecture decisions, working code, testing or reconciliation, and documentation of real platform behaviors discovered along the way, including problems caught and fixed, not just features that worked on the first try.
+**Dynamics 365 Business Central Developer & Functional Consultant** · MB-820 · MB-800 · Charlotte, NC · Open to remote and relocation (US and Canada)
 
-## 📦 Projects
+I build on Microsoft Dynamics 365 Business Central: AL extensions, integrations with Power Automate and Microsoft Teams, finance reporting in Power BI, and data migration. Every project below is end to end: designed, built, tested or reconciled, documented, and shown in a video.
 
-### [Warehouse Control](https://github.com/issakamo/business-central-warehouse-control)
-<a href="https://github.com/issakamo/business-central-warehouse-control"><img src="images/Project1_WarehouseControl_icon_216.png" alt="Warehouse Control" width="80"></a>
-Inventory exception detection and warehouse visibility. Automatically
-flags stock discrepancies and receiving variances during real posting
-processes, prioritizes them by variance severity, and surfaces them
-through a Role Center dashboard, Item Card integration, and management
-reporting.
-**Demonstrates:** event subscribers on standard posting codeunits,
-FlowField vs. frozen-snapshot data modeling, Word-layout reports,
-permission sets, automated tests.
-[Video walkthrough](https://youtu.be/G0yQwuGnR10)
+## Projects
 
-### [Purchase Control](https://github.com/issakamo/business-central-purchase-control)
-<a href="https://github.com/issakamo/business-central-purchase-control"><img src="images/Project2_PurchaseControl_icon_216.png" alt="Purchase Control" width="80"></a>
-Purchase order risk detection with full 3-way match validation
-(PO ↔ receipt ↔ invoice). Weighted risk scoring, a vendor reliability
-scorecard with a minimum-sample-size guard, and administrative-closure
-handling so resolved risk clears itself automatically.
-**Demonstrates:** multi-document business logic, a staged decision-
-table risk model, Business Central platform behaviors found and
-documented through manual verification (including a real match-status
-masking bug caught by hand-testing in the Web Client, not by an
-automated test).
-[Video walkthrough](https://youtu.be/cMcnb_IZdMk)
+| Project | The business problem it solves | Built with | Links |
+|---|---|---|---|
+| **Power Automate Approvals** | An invoice far above the agreed price is held from payment until the purchasing manager decides in Teams, with escalation and a full audit trail | AL, business events, API bound actions, Power Automate, Teams, Planner; 14 tests | [Repo](https://github.com/issakamo/business-central-power-automate-approvals) · [Video](https://youtu.be/IijLXlu24B0) |
+| **QuickBooks Online to Business Central Migration** | A distributor moves to Business Central at quarter-end; 54 of 54 accounts ($4.49M) reconciled to the cent after two trial runs | RapidStart, Python, opening balances through subledgers, sales tax, 1099 | [Repo](https://github.com/issakamo/business-central-quickbooks-migration) · [Video](https://youtu.be/4nT_AlCPxe8) |
+| **Finance Analytics** | Finance sees margin, budget vs. actual, aging and working capital, matching Business Central to the cent | 12 AL API queries, Power BI, DAX, row-level security, OAuth | [Repo](https://github.com/issakamo/business-central-finance-analytics) · [Video](https://youtu.be/KChtyXQfgjk) |
+| **Purchase Control** | Accounts payable knows which invoices to question: a three-way match with weighted risk and a vendor scorecard | AL, event subscribers; 24 tests | [Repo](https://github.com/issakamo/business-central-purchase-control) · [Video](https://youtu.be/cMcnb_IZdMk) |
+| **Warehouse Control** | Stock and receiving problems are caught while posting, not at the next count | AL, event subscribers, Role Center, Word reports; 8 tests | [Repo](https://github.com/issakamo/business-central-warehouse-control) · [Video](https://youtu.be/G0yQwuGnR10) |
+| **FX Integration** | Exchange rates sync from a live API without risking bad master data | AL, HttpClient, interfaces, OData API, offline tests | [Repo](https://github.com/issakamo/business-central-fx-integration) · [Video](https://youtu.be/ecQFkwDQ8xM) |
 
-### [FX Integration](https://github.com/issakamo/business-central-fx-integration)
-<a href="https://github.com/issakamo/business-central-fx-integration"><img src="images/Project3_FXIntegration_icon_216.png" alt="FX Integration" width="80"></a>
-Automated foreign exchange rate sync from a live external API
-([Frankfurter](https://frankfurter.dev)) into Business Central's native
-currency data, plus a read-only outbound OData v4 API.
-**Demonstrates:** AL `interface` types for a swappable, testable
-connector (mock vs. live HTTP), `HttpClient`/JSON parsing, retry and
-audit logging, and a safety guard against writing incorrect financial
-master data.
-[Video walkthrough](https://youtu.be/ecQFkwDQ8xM)
+## How I work
 
-### [Finance Analytics](https://github.com/issakamo/business-central-finance-analytics)
-<a href="https://github.com/issakamo/business-central-finance-analytics"><img src="images/ProjectA_FinanceAnalytics_icon_216.png" alt="Finance Analytics" width="80"></a>
-A Power BI finance report built on Business Central data: sales and
-margin, budget vs. actual, receivables aging, and working capital
-(DSO, DPO, DIO, cash conversion cycle). Twelve read-only AL API queries
-feed a star-schema model, deployed as a per-tenant extension to a
-Business Central online sandbox and reached through service-to-service
-OAuth. Every figure was reconciled against Business Central's own reports.
-**Demonstrates:** AL API queries, least-privilege permission sets,
-Entra app registration, Power BI data modeling and DAX, row-level
-security, and data findings documented from real ledger entries.
-[Video walkthrough](https://youtu.be/KChtyXQfgjk)
+- **Decisions are written down with their reasons**, in each repo's documentation.
+- **Problems are logged, not hidden**, with how each was narrowed down and fixed.
+- **Results are checked against Business Central's own numbers**: tests pass, reports reconcile, deployments need no manual edits.
 
-### [QuickBooks Migration](https://github.com/issakamo/business-central-quickbooks-migration)
-<a href="https://github.com/issakamo/business-central-quickbooks-migration"><img src="images/ProjectB_QuickBooksMigration_icon_216.png" alt="QuickBooks Migration" width="80"></a>
-A complete QuickBooks Online to Business Central migration for a
-fictional distributor, rehearsed in two trial runs (a local BC 28.3
-container, then a BC 29.0 online sandbox) and reconciled to the cent:
-all 54 accounts with a balance match the source, and the opening
-balance clearing account ends at $0.00.
-**Demonstrates:** data profiling and an issues log, account and
-master-data mapping, RapidStart packages built by Python scripts,
-opening balances through subledgers (AR, AP, FIFO stock, bank),
-NC/SC sales tax setup, 1099 tracking across a mid-year cutover, and a
-cutover checklist with go/no-go criteria.
-[Video walkthrough](https://youtu.be/4nT_AlCPxe8)
+## Skills
 
-## 🛠️ Technical Focus
+**Business Central:** AL, extensions, event subscribers, business events, API pages and queries, permission sets, automated tests, Word reports
+**Power Platform:** Power Automate, Teams adaptive cards, Planner, solutions with environment variables and connection references
+**Functional:** finance (G/L, AR, AP, bank), three-way match and payment holds, inventory and FIFO costing, US sales tax, 1099, data migration
+**Data:** Power BI (DAX, Power Query), SQL Server, Python, Excel
 
-`AL` · `Dynamics 365 Business Central` · Event-driven extension design
-· `HttpClient` / JSON / REST & OData v4 · API queries and OAuth
-(service-to-service) · Automated testing (AL Test Framework) ·
-Word-based reporting · `Power BI` / DAX · Data migration with
-RapidStart and `Python` · Docker and online sandboxes for BC development
+## Before Business Central
 
-## 📄 Certifications
+Six years as a Junior Business Analyst at a university in Ghana: led a 1,000+ account migration to Microsoft 365 with zero data loss, supported the SAP Business One Finance module, and built HR systems and SQL reporting. MSc in Information Systems, Northeastern University (Toronto); BSc in Computer Science.
 
-- MB-800: Microsoft Dynamics 365 Business Central Functional Consultant
-- MB-820: Microsoft Dynamics 365 Business Central Developer
+## Contact
 
-## 📫 Let's Connect
-
-[LinkedIn](https://linkedin.com/in/issakamo)
-Open to Business Central Developer / Technical Consultant roles in the US/Canada.
+[LinkedIn](https://www.linkedin.com/in/issakamo) · Open to Business Central developer and consultant projects in the US and Canada.
