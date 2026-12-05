@@ -25,10 +25,10 @@ I build on Microsoft Dynamics 365 Business Central: AL extensions, integrations 
 
 ## Skills
 
-**Business Central:** AL, extensions, event subscribers, business events, API pages and queries, permission sets, automated tests, Word reports
-**Power Platform:** Power Automate, Teams adaptive cards, Planner, solutions with environment variables and connection references
-**Functional:** finance (G/L, AR, AP, bank), three-way match and payment holds, inventory and FIFO costing, US sales tax, 1099, data migration
-**Data:** Power BI (DAX, Power Query), SQL Server, Python, Excel
+- **Business Central:** AL, extensions, event subscribers, business events, API pages and queries, permission sets, automated tests, Word reports
+- **Power Platform:** Power Automate, Teams adaptive cards, Planner, solutions with environment variables and connection references
+- **Functional:** finance (G/L, AR, AP, bank), three-way match and payment holds, inventory and FIFO costing, US sales tax, 1099, data migration
+- **Data:** Power BI (DAX, Power Query), SQL Server, Python, Excel
 
 ## Before Business Central
 
@@ -36,4 +36,4 @@ Six years as a Junior Business Analyst at a university in Ghana: led a 1,000+ ac
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/issakamo) · Open to Business Central developer and consultant projects in the US and Canada.
+[LinkedIn](https://www.linkedin.com/in/issakamo)
